@@ -19,6 +19,44 @@ export default function About() {
           Ways of working: Code reviews, collaboration, documentation, debugging
         </li>
       </ul>
+
+      <h2>Experience</h2>
+      <h3>Care Worker, Bluebird Care, London (Sept 2024 - Nov 2025)</h3>
+      <p>
+        <li>
+          Delivered personal care, kept accurate and confidential records.
+        </li>
+      </p>
+      <h3>
+        Support Worker, Glow Domiciliary Health Care, London (Feb 2024 - Aug
+        2024)
+      </h3>
+      <p>
+        <li>
+          Planned the weekly rota for 70 staffs across 10 clients and followed
+          up safeguarding concerns
+        </li>
+      </p>
+      <h3>
+        Assistant Care Worker, Adonnai Retirement Home, Nigeria (May 2022 - Apr
+        2023)
+      </h3>
+      <p>
+        <li>
+          Administered medication on schedule and protected resident
+          information.
+        </li>
+      </p>
+      <h3>
+        Junior Software Developer intern, Sidmach Technologies (Jul 2014 - Jun
+        2025)
+      </h3>
+      <p>
+        <li>
+          Wrote, tested and debugged code, and maintained and documented MqSQL
+          database.
+        </li>
+      </p>
     </>
   );
 }
