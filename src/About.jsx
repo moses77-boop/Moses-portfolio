@@ -57,6 +57,22 @@ export default function About() {
           database.
         </li>
       </p>
+
+      <h2>Education</h2>
+      <ul>
+        <li>
+          CodeYourFuture (Manchester): Intro to Digital (May 2026), Intro to
+          Programming (Sept 2026 - Present)
+        </li>
+        <li>
+          Diploma in Health and Social Care, Alison, UK (Jan 2025 - Dec 2025)
+        </li>
+        <li>Diploma in Phlebotomy, Alison, UK (Dec 2024 - Nov 2025)</li>
+        <li>
+          BSc Computer Science, Adeleke University, Nigeria (Sept 2015 - Jul
+          2020)
+        </li>
+      </ul>
     </>
   );
 }
