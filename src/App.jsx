@@ -40,7 +40,7 @@ export default function App() {
         {hash === "#home" && (
           <>
             <header>
-              <h1>Hi there! Welcome to my page</h1>
+              <h1>Hi there! Welcome to my portfolio</h1>
               <p>Trainee software developer at CodeYourFuture</p>
             </header>
             <h2>Projects</h2>
