@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { project } from "./project.js";
+import About from "./About.jsx";
 
 const pages = [
   { hash: "#home", label: "Home" },
