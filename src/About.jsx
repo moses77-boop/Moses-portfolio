@@ -9,7 +9,6 @@ export default function About() {
         more than two years of care-sector experience and a reliable,
         person-centred approach to teamwork.
       </p>
-
       <h2>Skills</h2>
       <ul>
         <li>Language: JavaScript (ES6+), React, HTML5, CSS, MySQL, C#</li>
@@ -19,7 +18,6 @@ export default function About() {
           Ways of working: Code reviews, collaboration, documentation, debugging
         </li>
       </ul>
-
       <h2>Experience</h2>
       <h3>Care Worker, Bluebird Care, London (Sept 2024 - Nov 2025)</h3>
       <p>
@@ -57,7 +55,6 @@ export default function About() {
           database.
         </li>
       </p>
-
       <h2>Education</h2>
       <ul>
         <li>
@@ -73,6 +70,19 @@ export default function About() {
           2020)
         </li>
       </ul>
+      ,<h2>Volunteering</h2>
+      <h3>
+        Social Supermarket Assistant, Greater Together Manchester (Jun 2026 -
+        Present)
+      </h3>
+      <p>
+        Keep stock records and support up to 20 people per shopping session.
+      </p>
+      <h3>Gardener, Growing Together Levenshulme (Feb 2026 - Present)</h3>
+      <p>
+        Troubleshoot organisations website, manage social media content and lead
+        therapeutic gardening activities.
+      </p>
     </>
   );
 }
