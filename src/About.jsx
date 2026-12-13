@@ -11,7 +11,7 @@ export default function About() {
       </p>
       <h2>Skills</h2>
       <ul>
-        <li>Language: JavaScript (ES6+), React, HTML5, CSS, MySQL, C#</li>
+        <li>Languages: JavaScript (ES6+), React, HTML5, CSS, MySQL, C#</li>
         <li>Frameworks: Node.js</li>
         <li>Tools: Git, GitHub, VS Code, Google Sheets</li>
         <li>
