@@ -60,7 +60,7 @@ export default function App() {
             ))}
           </>
         )}
-        {hash === "#about" && <h1>About me (coming soon)</h1>}
+        {hash === "#about" && <About/>}
         {hash === "#contact" && <h1>Contact me (coming soon)</h1>}
       </main>
     </div>
