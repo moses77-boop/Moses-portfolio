@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { project } from "./project.js";
 import About from "./About.jsx";
+import Contact from "./Contact.jsx";
 
 const pages = [
   { hash: "#home", label: "Home" },
@@ -60,7 +61,7 @@ export default function App() {
             ))}
           </>
         )}
-        {hash === "#about" && <About/>}
+        {hash === "#about" && <About />}
         {hash === "#contact" && <h1>Contact me (coming soon)</h1>}
       </main>
     </div>
