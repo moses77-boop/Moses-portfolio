@@ -9,7 +9,7 @@ export default function Contact() {
           <a href="mailto:mosesjeffrey74@gmail.com">mosesjeffrey74@gmail.com</a>
         </li>
         <li>Address: Manchester</li>
-        <li>Number: (+44)07940951768</li>
+        <li>Number: (+44)07940••••••</li>
       </ul>
     </>
   );
