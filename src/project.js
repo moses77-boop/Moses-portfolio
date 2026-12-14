@@ -10,7 +10,8 @@ export const project = [
     title: "A Horse API",
     description:
       "A small Express API that returns random horses and their details.",
-    link: "https://horse-netlify.netlify.app",
+    website: "https://horse-netlify.netlify.app",
+    link: "https://github.com/moses77-boop/horse-netlify.git",
     image: "screenshots/horse-api.png",
   },
 ];
