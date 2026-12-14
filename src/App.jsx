@@ -57,6 +57,9 @@ export default function App() {
                   />
                 )}
                 {projects.link && <a href={projects.link}>View project</a>}
+                {projects.website && (
+                  <a href={projects.website}>View website</a>
+                )}
               </article>
             ))}
           </>
