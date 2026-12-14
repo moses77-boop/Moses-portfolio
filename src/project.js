@@ -4,13 +4,13 @@ export const project = [
     description:
       "A JavaScript group project with Jest tests, played in the terminal.",
     link: "https://github.com/moses77-boop/Project-terminal-tic-tac-toe.git",
-    image: "",
+    image: "screenshots/tic-tac-toe.png",
   },
   {
     title: "A Horse API",
     description:
       "A small Express API that returns random horses and their details.",
     link: "https://horse-netlify.netlify.app",
-    image: "",
+    image: "screenshots/horse-api.png",
   },
 ];
