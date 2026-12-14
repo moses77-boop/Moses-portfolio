@@ -70,7 +70,7 @@ export default function About() {
           2020)
         </li>
       </ul>
-      ,<h2>Volunteering</h2>
+      <h2>Volunteering</h2>
       <h3>
         Social Supermarket Assistant, Greater Together Manchester (Jun 2026 -
         Present)
