@@ -30,6 +30,10 @@ export default function Explore() {
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
     >
+      <img
+        src={import.meta.env.BASE_URL + slide.image}
+        alt={`Screenshot of ${slide.title}`}
+      />
       <button
         className="arrow prev"
         onClick={() => go(-1)}
