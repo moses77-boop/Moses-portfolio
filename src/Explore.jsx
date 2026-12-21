@@ -42,7 +42,7 @@ export default function Explore() {
         onClick={() => go(1)}
         aria-label="Next project"
       >
-        ‹
+        ›
       </button>
       <div className="caption">
         <strong>{slide.title} </strong>
