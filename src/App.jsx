@@ -21,7 +21,9 @@ export default function App() {
   return (
     <div className="layout">
       <nav>
-        <strong>Precious Moses</strong>
+        <strong className="brand">
+          <b className="monogram">Precious Moses</b>
+        </strong>
         {pages.map((page) => (
           <a
             key={page.hash}
