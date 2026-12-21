@@ -186,3 +186,15 @@ article a:hover {
     font-size: 2rem;
   }
 }
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.monogram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+}
