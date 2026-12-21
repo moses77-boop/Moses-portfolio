@@ -197,4 +197,12 @@ article a:hover {
   align-items: center;
   justify-content: center;
   width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #ffd166;
+  color: #1c2e3e;
+  font:
+    800 16px ui-monospace,
+    monospace;
+  letter-spacing: -1px;
 }
