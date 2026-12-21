@@ -52,11 +52,25 @@ export default function App() {
               <article key={projects.title}>
                 <h3>{projects.title}</h3>
                 <p>{projects.description}</p>
-                {projects.image && (
-                  <img
-                    src={import.meta.env.BASE_URL + projects.image}
-                    alt={`Screenshot of ${projects.title}`}
+                {projects.video ? (
+                  <video
+                    controls
+                    preload="metadata"
+                    playsInline
+                    poster={
+                      projects.image
+                        ? import.meta.env.BASE_URL + projects.image
+                        : undefined
+                    }
+                    src={import.meta.env.BASE_URL + projects.video}
                   />
+                ) : (
+                  projects.image && (
+                    <img
+                      src={import.meta.env.BASE_URL + projects.image}
+                      alt={`Screenshot of ${projects.title}`}
+                    />
+                  )
                 )}
                 {projects.link && <a href={projects.link}>View project</a>}
                 {projects.website && (
