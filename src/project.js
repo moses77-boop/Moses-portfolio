@@ -17,7 +17,8 @@ export const project = [
   },
   {
     title: "Project: TV Shows",
-    description: "A JavaScript group project using API to display data.",
+    description:
+      "A JavaScript group project that turns TV show API data into something people can easily browse.",
     website: "https://moses77-boop.github.io/Project-TV-Show/",
     link: "https://github.com/moses77-boop/Project-TV-Show.git",
     image: "screenshots/tv-show.png",
