@@ -166,9 +166,12 @@ article a:hover {
   .layout {
     flex-direction: column;
   }
+  nav strong {
+    width: 100%;
+  }
   nav {
     width: 100%;
-    padding: 16px;
+    padding: 8px 16px;
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
