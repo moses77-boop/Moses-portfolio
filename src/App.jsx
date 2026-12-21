@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { project } from "./project.js";
 import About from "./About.jsx";
 import Contact from "./Contact.jsx";
+import Explore from "./Explore.jsx";
 
 const pages = [
   { hash: "#home", label: "Home" },
@@ -21,7 +22,9 @@ export default function App() {
   return (
     <div className="layout">
       <nav>
-        <strong>Precious Moses</strong>
+        <strong className="brand">
+          <b className="monogram">PM</b>Precious Moses
+        </strong>
         {pages.map((page) => (
           <a
             key={page.hash}
@@ -45,16 +48,32 @@ export default function App() {
               <h1>Hi there! Welcome to my portfolio</h1>
               <p>Trainee software developer at CodeYourFuture</p>
             </header>
+            <h2>Explore</h2>
+            <Explore />
             <h2>Projects</h2>
             {project.map((projects) => (
               <article key={projects.title}>
                 <h3>{projects.title}</h3>
                 <p>{projects.description}</p>
-                {projects.image && (
-                  <img
-                    src={import.meta.env.BASE_URL + projects.image}
-                    alt={`Screenshot of ${projects.title}`}
+                {projects.video ? (
+                  <video
+                    controls
+                    preload="metadata"
+                    playsInline
+                    poster={
+                      projects.image
+                        ? import.meta.env.BASE_URL + projects.image
+                        : undefined
+                    }
+                    src={import.meta.env.BASE_URL + projects.video}
                   />
+                ) : (
+                  projects.image && (
+                    <img
+                      src={import.meta.env.BASE_URL + projects.image}
+                      alt={`Screenshot of ${projects.title}`}
+                    />
+                  )
                 )}
                 {projects.link && <a href={projects.link}>View project</a>}
                 {projects.website && (
