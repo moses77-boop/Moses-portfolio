@@ -20,4 +20,43 @@ export default function Explore() {
   const go = (step) =>
     setIndex((i) => (i + step + slides.length) % slides.length);
   const slide = slides[index];
+
+  return (
+    <section
+      className="explore"
+      aria-label="Project slideshow"
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+      onFocus={() => setPaused(true)}
+      onBlur={() => setPaused(false)}
+    >
+      <button
+        className="arrow prev"
+        onClick={() => go(-1)}
+        aria-label="Previous project"
+      >
+        ‹
+      </button>
+      <button
+        className="arrow next"
+        onClick={() => go(1)}
+        aria-label="Next project"
+      >
+        ‹
+      </button>
+      <div className="caption">
+        <strong>{slide.title} </strong>
+        <span>
+          {slides.map((project, i) => (
+            <button
+              key={project.title}
+              className={i === index ? "dot active" : "dot"}
+              onClick={() => setIndex(i)}
+              aria-label={`Show ${project.title}`}
+            />
+          ))}
+        </span>
+      </div>
+    </section>
+  );
 }
