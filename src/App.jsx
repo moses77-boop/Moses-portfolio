@@ -22,7 +22,7 @@ export default function App() {
     <div className="layout">
       <nav>
         <strong className="brand">
-          <b className="monogram">Precious Moses</b>
+          <b className="monogram">PM</b>Precious Moses
         </strong>
         {pages.map((page) => (
           <a
