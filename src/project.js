@@ -14,6 +14,5 @@ export const project = [
     website: "https://horse-netlify.netlify.app",
     link: "https://github.com/moses77-boop/horse-netlify.git",
     image: "screenshots/horse-api.png",
-    video: "",
   },
 ];
