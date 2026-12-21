@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { project } from "./project.js";
 import About from "./About.jsx";
 import Contact from "./Contact.jsx";
+import Explore from "./Explore.jsx";
 
 const pages = [
   { hash: "#home", label: "Home" },
@@ -47,6 +48,8 @@ export default function App() {
               <h1>Hi there! Welcome to my portfolio</h1>
               <p>Trainee software developer at CodeYourFuture</p>
             </header>
+            <h2>Explore</h2>
+            <Explore />
             <h2>Projects</h2>
             {project.map((projects) => (
               <article key={projects.title}>
