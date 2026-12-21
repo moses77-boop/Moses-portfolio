@@ -15,4 +15,11 @@ export const project = [
     link: "https://github.com/moses77-boop/horse-netlify.git",
     image: "screenshots/horse-api.png",
   },
+  {
+    title: "Project: TV Shows",
+    description: "A JavaScript group project using API to display data.",
+    website: "https://moses77-boop.github.io/Project-TV-Show/",
+    link: "https://github.com/moses77-boop/Project-TV-Show.git",
+    image: "screenshots/tv-show.png",
+  },
 ];
