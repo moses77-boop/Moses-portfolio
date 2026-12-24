@@ -26,6 +26,36 @@ export default function ProjectList() {
             ⌄
           </span>
         </button>
+
+        <div
+          className="project-body"
+          id={`panel-${i}`}
+          role="region"
+          aria-labelledby={`head-${i}`}
+        >
+          <div className="project-inner">
+            {projects.video ? (
+              <video
+                controls
+                preload="metadata"
+                playsInline
+                poster={
+                  projects.image
+                    ? import.meta.env.BASE_URL + projects.image
+                    : undefined
+                }
+                src={import.meta.env.BASE_URL + projects.video}
+              />
+            ) : (
+              projects.image && (
+                <img
+                  src={import.meta.env.BASE_URL + projects.image}
+                  alt={`Screenshot of ${projects.title}`}
+                />
+              )
+            )}
+          </div>
+        </div>
       </article>
     );
   });
