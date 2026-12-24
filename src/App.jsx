@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { project } from "./project.js";
 import About from "./About.jsx";
 import Contact from "./Contact.jsx";
 import Explore from "./Explore.jsx";
@@ -52,7 +51,7 @@ export default function App() {
             <h2>Explore</h2>
             <Explore />
             <h2>Projects</h2>
-            <ProjectList/>
+            <ProjectList />
           </>
         )}
         {hash === "#about" && <About />}
