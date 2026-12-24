@@ -17,7 +17,15 @@ export default function ProjectList() {
           aria-expanded={open}
           aria-controls={`panel-${i}`}
           onClick={() => setOpenIndex(open ? null : i)}
-        ></button>
+        >
+          <span>
+            <strong>{projects.title}</strong>
+            <small>{projects.description}</small>
+          </span>
+          <span className="chevron" aria-hidden="true">
+            ⌄
+          </span>
+        </button>
       </article>
     );
   });
