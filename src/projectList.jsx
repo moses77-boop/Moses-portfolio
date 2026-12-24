@@ -54,6 +54,10 @@ export default function ProjectList() {
                 />
               )
             )}
+            <div className="project-links">
+              {projects.link && <a href={projects.link}>View project</a>}
+              {projects.website && <a href={projects.website}>View website</a>}
+            </div>
           </div>
         </div>
       </article>
