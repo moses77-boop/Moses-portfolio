@@ -241,6 +241,19 @@ article a:hover {
   min-width: 0;
 }
 
+.project { padding: 0; overflow: hidden; }
+.project-head { all: unset; box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; padding: 16px 24px; font: inherit; color: inherit; cursor: pointer; }
+.project-head:hover { background: #eef5f3; }
+.project-head:focus-visible { outline: 3px solid #ffd166; outline-offset: -3px; }
+.project-head > span:first-child { display: flex; flex-direction: column; }
+.project-head small { color: #4a5d6b; font-size: 1rem; }
+.chevron { font-size: 28px; color: #17695e; transition: transform 0.3s; }
+.project.open .chevron { transform: rotate(180deg); }
+.project-body { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows 0.35s ease, visibility 0s 0.35s; }
+.project.open .project-body { grid-template-rows: 1fr; visibility: visible; transition: grid-template-rows 0.35s ease, visibility 0s; }
+.project-inner { overflow: hidden; min-height: 0; padding: 0 24px; }
+.project-links { padding-bottom: 20px; }
+
 @media (prefers-reduced-motion: reduce) {
   .track {
     transition: none;
