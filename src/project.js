@@ -1,5 +1,13 @@
 export const project = [
   {
+    title: "An AI field-guide",
+    description:
+      "An educational AI blog about history, types and useful toolkit.",
+    website: "https://moses77-boop.github.io/ai-field-guide/",
+    link: "https://github.com/moses77-boop/ai-field-guide.git",
+    image: "screenshots/ai-field-guide.png",
+  },
+  {
     title: "A Horse API",
     description:
       "A small Express API that returns random horses and their details.",
@@ -15,7 +23,6 @@ export const project = [
     image: "screenshots/tic-tac-toe.png",
     video: "videos/tic-tac-toe.webm",
   },
-
   {
     title: "TV Shows",
     description:
