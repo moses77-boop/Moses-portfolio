@@ -3,6 +3,7 @@ import { project } from "./project.js";
 import About from "./About.jsx";
 import Contact from "./Contact.jsx";
 import Explore from "./Explore.jsx";
+import ProjectList from "./projectList.jsx";
 
 const pages = [
   { hash: "#home", label: "Home" },
@@ -51,36 +52,7 @@ export default function App() {
             <h2>Explore</h2>
             <Explore />
             <h2>Projects</h2>
-            {project.map((projects) => (
-              <article key={projects.title}>
-                <h3>{projects.title}</h3>
-                <p>{projects.description}</p>
-                {projects.video ? (
-                  <video
-                    controls
-                    preload="metadata"
-                    playsInline
-                    poster={
-                      projects.image
-                        ? import.meta.env.BASE_URL + projects.image
-                        : undefined
-                    }
-                    src={import.meta.env.BASE_URL + projects.video}
-                  />
-                ) : (
-                  projects.image && (
-                    <img
-                      src={import.meta.env.BASE_URL + projects.image}
-                      alt={`Screenshot of ${projects.title}`}
-                    />
-                  )
-                )}
-                {projects.link && <a href={projects.link}>View project</a>}
-                {projects.website && (
-                  <a href={projects.website}>View website</a>
-                )}
-              </article>
-            ))}
+            <ProjectList/>
           </>
         )}
         {hash === "#about" && <About />}
