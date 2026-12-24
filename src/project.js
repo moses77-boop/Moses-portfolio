@@ -2,7 +2,7 @@ export const project = [
   {
     title: "An AI field-guide",
     description:
-      "An educational AI blog about history, types and useful toolkit.",
+      "An educational AI blog with history, types and useful toolkit.",
     website: "https://moses77-boop.github.io/ai-field-guide/",
     link: "https://github.com/moses77-boop/ai-field-guide.git",
     image: "screenshots/ai-field-guide.png",
