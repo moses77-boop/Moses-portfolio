@@ -47,7 +47,7 @@ export default function About() {
       </p>
       <h3>
         Junior Software Developer intern, Sidmach Technologies (Jul 2014 - Jun
-        2025)
+        2015)
       </h3>
       <p>
         <li>
