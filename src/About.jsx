@@ -59,7 +59,7 @@ export default function About() {
       <ul>
         <li>
           CodeYourFuture (Manchester): Intro to Digital (May 2026), Intro to
-          Programming (Sept 2026 - Present)
+          Programming (Sept 2026 - Dec 2026)
         </li>
         <li>
           Diploma in Health and Social Care, Alison, UK (Jan 2025 - Dec 2025)
